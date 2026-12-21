@@ -1,0 +1,33 @@
+{
+ "n": 3582,
+ "name": "Printing & Photo Books Storage Estimator",
+ "function": "estimates cards and backups for prints: gigabytes, per-card load and archive total",
+ "palette": "#fda4af",
+ "layout": "bench",
+ "port": 35820,
+ "defaults": [
+  24.0,
+  60.0,
+  2.0,
+  2.0
+ ],
+ "result": [
+  1.44,
+  0.72,
+  1066.67,
+  4.32
+ ],
+ "inputs": [
+  "Frames / photos",
+  "MB per frame",
+  "Cards",
+  "Backup copies"
+ ],
+ "outputs": [
+  "Total size (GB)",
+  "GB per card",
+  "Frames per 64 GB card",
+  "Archive total with backups (GB)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"14\" width=\"72\" height=\"92\" rx=\"6\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"8\"/><path d=\"M24 84 L48 58 L66 76 L80 62 L96 84\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"6\"/><circle cx=\"44\" cy=\"36\" r=\"8\" fill=\"#fda4af\"/></svg>"
+}
